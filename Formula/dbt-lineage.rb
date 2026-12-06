@@ -2,28 +2,28 @@
 class DbtLineage < Formula
   desc "PR-time dbt lineage, impact analysis and rebuild plans without a warehouse"
   homepage "https://github.com/sipemu/dbt-lineage-viewer"
-  version "0.20.0"
+  version "0.21.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.20.0/dbt-lineage-v0.20.0-aarch64-apple-darwin.tar.gz"
-      sha256 "95ef3baf22e35e00ff45d9f56933718e021dcbb8c0f378ab2f308ea971bd5a9f"
+      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.21.0/dbt-lineage-v0.21.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9096f4dc5f280e637ba1c86adb15446f1884a91c6279a0a282012ede049d4dc3"
     end
     on_intel do
-      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.20.0/dbt-lineage-v0.20.0-x86_64-apple-darwin.tar.gz"
-      sha256 "abaf48637fe2dd531c6f11059b7a4a0ece9976ba9ae5f74e993c221c06d9f841"
+      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.21.0/dbt-lineage-v0.21.0-x86_64-apple-darwin.tar.gz"
+      sha256 "171bf4a58f94487f5d13e093e54f2f3bd4443fb33ea8fd7e1b82e582f4a04b58"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.20.0/dbt-lineage-v0.20.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d8051ea326963a7b57fc2f0dd330f4b71333486bb1cb98c333cf6ce7d3d336b4"
+      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.21.0/dbt-lineage-v0.21.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4dc387d6c1806b0523bfa5f4241a26785524524845cfacac87c30c30d6984722"
     end
     on_intel do
-      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.20.0/dbt-lineage-v0.20.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4ef42c9caf70e3529ef6400ddec1f6e31f1faf0264b59c3fa0557165699e0438"
+      url "https://github.com/sipemu/dbt-lineage-viewer/releases/download/v0.21.0/dbt-lineage-v0.21.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "82bf3e027b8a04db5e67ef672dd39a345f02c03e4192c6e206a38b1f5434ac3c"
     end
   end
 
